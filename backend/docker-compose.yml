@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: campus-fixit-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: campus_fixit
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - campus_fixit_data:/var/lib/postgresql/data
+
+volumes:
+  campus_fixit_data:

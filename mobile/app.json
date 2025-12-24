@@ -1,0 +1,20 @@
+{
+    "expo": {
+        "name": "Campus FixIt",
+        "slug": "campus-fixit",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "userInterfaceStyle": "light",
+        "newArchEnabled": true,
+        "assetBundlePatterns": [
+            "**/*"
+        ],
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.campusfixit.app"
+        },
+        "android": {
+            "package": "com.campusfixit.app"
+        }
+    }
+}
